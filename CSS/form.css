@@ -1,0 +1,97 @@
+/* General body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFF5E6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Form container */
+.form-container {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    padding: 30px 40px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Form heading */
+.form-container h2 {
+    color: #FF6F61;
+    margin-bottom: 20px;
+}
+
+/* Input fields */
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    border: 1px solid #FFA500;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Buttons */
+.form-container button {
+    width: 100%;
+    background-color: #FF6F61;
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.form-container button:hover {
+    background-color: #FF8C42;
+}
+
+/* Links */
+.form-container a {
+    color: #FF6F61;
+    text-decoration: none;
+}
+
+.form-container a:hover {
+    text-decoration: underline;
+}
+
+/* Checkbox rows */
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Alert messages */
+.msg {
+    margin-top: 15px;
+    color: #FF6F61;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .form-container {
+        padding: 20px;
+    }
+}

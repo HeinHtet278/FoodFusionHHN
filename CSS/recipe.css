@@ -1,0 +1,163 @@
+/* ==============================
+   FoodFusion - Recipe Listing Page
+   Clean Modern Card Design
+   ============================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== Page Container ====== */
+.recipe-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 50px auto;
+}
+
+/* ====== Page Title ====== */
+.page-title {
+  text-align: center;
+  font-size: 2.4em;
+  color: #ff7b54;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.page-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+  font-size: 1em;
+}
+
+
+/* ====== Recipe Grid ====== */
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* ====== Recipe Card ====== */
+.recipe-card {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* ====== Image ====== */
+.recipe-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.recipe-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.recipe-card:hover .recipe-image img {
+  transform: scale(1.08);
+}
+
+/* ====== Content ====== */
+.recipe-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.recipe-content h3 {
+  margin: 0 0 8px;
+  font-size: 1.3em;
+  color: #333;
+}
+
+.recipe-author {
+  font-size: 0.9em;
+  color: #888;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.recipe-desc {
+  font-size: 0.95em;
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.recipe-meta {
+  font-size: 0.85em;
+  color: #777;
+  background-color: #fff1e6;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+/* ====== View Button ====== */
+.view-btn {
+  align-self: flex-start;
+  background-color: #ff7b54;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.view-btn:hover {
+  background-color: #ff9f68;
+  transform: translateY(-2px);
+}
+
+/* ====== Animation ====== */
+.recipe-card {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.recipe-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.7s ease;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 1.8em;
+  }
+
+  .recipe-content h3 {
+    font-size: 1.1em;
+  }
+
+  .recipe-filter-form select {
+    width: 100%;
+    max-width: 250px;
+  }
+}

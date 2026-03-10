@@ -1,0 +1,430 @@
+/* === General Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fffaf7;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* === Hero Section === */
+.hero {
+  background: url('../images/hero-bg.jpg') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero span {
+  color: #ff7043;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.hero button {
+  background: #ff7043;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.hero button:hover {
+  background: #e85c2c;
+}
+
+/* Modal Background */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  padding-top: 70px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.4);
+}
+
+/* Modal Background */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.4);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* When Active */
+.modal.show {
+  display: block;
+  opacity: 1;
+}
+
+/* ===== Popup Modal ===== */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 2000; /* Ensure it appears above everything */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+  justify-content: center;
+  align-items: center;
+}
+
+.modal.show {
+  display: flex; /* Center it when visible */
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Close button */
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* Form Styling */
+#registerForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#registerForm input {
+  padding: 10px;
+  border: 1px solid orange;
+  border-radius: 6px;
+}
+.submit-btn {
+  background-color: #ff7e5f;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+.submit-btn:hover {
+  background-color: #ff7043;
+}
+#registerForm p {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+#registerForm a {
+  color: #ff7043;
+  text-decoration: none;
+}
+#registerForm a:hover {
+  text-decoration: underline;
+}
+
+/* ====== Feature Recipe Grid ====== */
+.featured_recipe_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+
+}
+
+/* ====== Recipe Card ====== */
+.featured_recipe_card {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.featured_recipe_card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* ====== Image ====== */
+.featured_recipe_image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.featured_recipe_image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.featured_recipe_card:hover .recipe-image img {
+  transform: scale(1.08);
+}
+
+/* ====== Content ====== */
+.featured_recipe_content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.featured_recipe_content h3 {
+  margin: 0 0 8px;
+  font-size: 1.3em;
+  color: #333;
+}
+
+.recipe-author {
+  font-size: 0.9em;
+  color: #888;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.recipe-desc {
+  font-size: 0.95em;
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.recipe-meta {
+  font-size: 0.85em;
+  color: #777;
+  background-color: #fff1e6;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+/* ====== View Button ====== */
+.view-btn {
+  align-self: flex-start;
+  background-color: #ff7b54;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.view-btn:hover {
+  background-color: #ff9f68;
+  transform: translateY(-2px);
+}
+
+
+/* === News Feed Section === */
+.news-feed {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fffaf7;
+}
+
+.news-feed h2 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.news-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.news-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+.news-card:hover {
+  transform: translateY(-5px);
+}
+.news-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.news-card h3 {
+  margin: 15px 0 10px;
+  color: #ff7043;
+}
+.news-card p {
+  padding: 0 15px 20px;
+  color: #555;
+}
+
+/* === Carousel Section === */
+.carousel {
+  padding: 60px 0;
+  text-align: center;
+  background: #fff;
+}
+.carousel h2 {
+  margin-bottom: 20px;
+}
+.carousel-container {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.carousel-slide {
+  display: none;
+}
+.carousel-slide img {
+  width: 100%;
+  border-radius: 12px;
+}
+.caption {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 10px;
+  border-radius: 0 0 12px 12px;
+  position: relative;
+  top: -4px;
+}
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 45%;
+  padding: 12px;
+  color: #fff;
+  background: rgba(0,0,0,0.5);
+  border-radius: 50%;
+  user-select: none;
+}
+.prev:hover, .next:hover {
+  background: rgba(0,0,0,0.8);
+}
+.prev { left: 15px; }
+.next { right: 15px; }
+
+.dots {
+  margin-top: 15px;
+}
+.dot {
+  height: 12px;
+  width: 12px;
+  margin: 0 4px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+.active, .dot:hover {
+  background-color: #ff7043;
+}
+
+/* === Cookie Consent === */
+.cookie-consent {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  z-index: 999;
+}
+.cookie-consent a {
+  color: #ff7043;
+  text-decoration: none;
+}
+.cookie-consent button {
+  background: #ff7043;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+.cookie-consent button:hover {
+  background: #e85c2c;
+}
+
+/* === Footer === 
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #ff7043;
+  color: white;
+  margin-top: 40px;
+}*/

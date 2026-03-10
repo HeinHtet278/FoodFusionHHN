@@ -1,0 +1,96 @@
+/* ===== General Styling ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  color: #333;
+}
+
+/* ===== Section Layout ===== */
+.privacy-policy {
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.privacy-policy .content {
+  background: #fff;
+  max-width: 900px;
+  width: 100%;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.privacy-policy .content:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Typography ===== */
+.privacy_h1 {
+  font-size: 2.5rem;
+  color: #2b7a78;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.privacy_h2 {
+  font-size: 1.5rem;
+  color: #3aafa9;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.privacy_h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: #3aafa9;
+  margin-top: 5px;
+  border-radius: 2px;
+}
+
+p, ul {
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+ul {
+  list-style: disc;
+  margin-left: 40px;
+}
+
+/* ===== Links ===== */
+a {
+  color: #2b7a78;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .privacy-policy {
+    padding: 40px 10px;
+  }
+
+  .privacy-policy .content {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+}

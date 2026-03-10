@@ -1,0 +1,114 @@
+/* Main layout */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+.main-content {
+    max-width: 1200px;
+    margin: 80px auto 40px;
+    padding: 20px;
+}
+
+.resource_h1 {
+    color: #0077cc;
+    margin-bottom: 10px;
+}
+
+.resource_p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Filter form */
+.filter-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-form input,
+.filter-form select,
+.filter-form button {
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.filter-form button {
+    background-color: #0077cc;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-form button:hover {
+    background-color: #005fa3;
+}
+
+/* Resources container */
+.resources-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Resource card */
+.resource-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    width: 300px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.resource-card h3 {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.resource-card .resource_p {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.download-btn {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #ff6600;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background-color: #e65500;
+}
+
+/* Responsive grid */
+@media (max-width: 1024px) {
+    .resource-card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 768px) {
+    .resource-card {
+        width: 100%;
+    }
+}
